@@ -1024,7 +1024,7 @@
 ],
 "px0": 28.05,
 "inval": 24.81,
-"cerrada": false,
+"cerrada": true,
 "macro": {
 "usd": "sube",
 "usd_ratio": 99.6,
@@ -1119,6 +1119,35 @@
 "china": "mixta",
 "china_cmf": 0.054,
 "eslabon": "C3-ENERGIA",
+"cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
+}
+},
+{
+"date": "2026-12-02",
+"sym": "SOXX",
+"fase": "DESPERTANDO",
+"pts": 10,
+"pre": 0,
+"caida": -33.0,
+"cmf": -0.032,
+"sil": 3,
+"vr": 0.78,
+"huellas": [
+"−33% de su máx 52s (paliza)",
+"volumen 0.78× — nadie habla de él",
+"0/3 estructurales (64-65% hist. a 4 sem)",
+"GIRO VERTICAL 4.3× (impulso +5.1 en 3s)"
+],
+"px0": 142.79,
+"inval": 119.7,
+"cerrada": false,
+"macro": {
+"usd": "sube",
+"usd_ratio": 105.6,
+"usd_cmf": 0.184,
+"china": "floja",
+"china_cmf": -0.207,
+"eslabon": "C2-OBRA",
 "cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
 }
 }
