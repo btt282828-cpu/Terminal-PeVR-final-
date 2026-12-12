@@ -7831,6 +7831,12 @@
 },
 {
 "date": "2026-12-11",
+"tag": "CLÍMAX",
+"sym": "JETS",
+"dir": -1
+},
+{
+"date": "2026-12-11",
 "tag": "CAPITUL",
 "sym": "XLB",
 "dir": 1
@@ -7838,13 +7844,13 @@
 {
 "date": "2026-12-11",
 "tag": "CAPITUL",
-"sym": "VGK",
+"sym": "XLE",
 "dir": 1
 },
 {
 "date": "2026-12-11",
 "tag": "CAPITUL",
-"sym": "RSP",
+"sym": "XOP",
 "dir": 1
 },
 {
@@ -7885,26 +7891,32 @@
 },
 {
 "date": "2026-12-11",
+"tag": "GIRO",
+"sym": "GDX",
+"dir": -1
+},
+{
+"date": "2026-12-11",
+"tag": "GIRO",
+"sym": "SIL",
+"dir": -1
+},
+{
+"date": "2026-12-11",
 "tag": "RISK",
 "sym": "XTB",
 "dir": -1
 },
 {
 "date": "2026-12-11",
-"tag": "FLOW",
-"sym": "CGW",
-"dir": -1
-},
-{
-"date": "2026-12-11",
 "tag": "0/3",
-"sym": "SMH",
+"sym": "SOXX",
 "dir": 1
 },
 {
 "date": "2026-12-11",
 "tag": "0/3",
-"sym": "SOXX",
+"sym": "SMH",
 "dir": 1
 },
 {
