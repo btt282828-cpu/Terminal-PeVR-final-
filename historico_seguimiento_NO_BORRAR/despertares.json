@@ -1266,5 +1266,34 @@
 "eslabon": "C2-OBRA",
 "cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
 }
+},
+{
+"date": "2026-12-15",
+"sym": "SIL",
+"fase": "DESPERTANDO",
+"pts": 10,
+"pre": 0,
+"caida": -41.5,
+"cmf": -0.043,
+"sil": 3,
+"vr": 0.71,
+"huellas": [
+"−42% de su máx 52s (paliza)",
+"31 pts bajo su media histórica",
+"volumen 0.71× — nadie habla de él",
+"8 semanas dormido en Rezagado"
+],
+"px0": 68.93,
+"inval": 58.48,
+"cerrada": false,
+"macro": {
+"usd": "sube",
+"usd_ratio": 106.6,
+"usd_cmf": 0.197,
+"china": "mixta",
+"china_cmf": -0.208,
+"eslabon": "C2-OBRA",
+"cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
+}
 }
 ]
