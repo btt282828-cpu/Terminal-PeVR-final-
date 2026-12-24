@@ -1382,5 +1382,34 @@
 "eslabon": "C2-OBRA",
 "cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
 }
+},
+{
+"date": "2026-12-23",
+"sym": "IBIT",
+"fase": "DESPERTANDO",
+"pts": 10,
+"pre": 0,
+"caida": -51.0,
+"cmf": 0.02,
+"sil": 3,
+"vr": 0.78,
+"huellas": [
+"−51% de su máx 52s (paliza)",
+"48 pts bajo su media histórica",
+"volumen 0.78× — nadie habla de él",
+"0/3 estructurales (64-65% hist. a 4 sem)"
+],
+"px0": 26.59,
+"inval": 24.02,
+"cerrada": false,
+"macro": {
+"usd": "sube",
+"usd_ratio": 105.2,
+"usd_cmf": 0.168,
+"china": "mixta",
+"china_cmf": -0.042,
+"eslabon": "C2-OBRA",
+"cascada": "sin sentido claro"
+}
 }
 ]
