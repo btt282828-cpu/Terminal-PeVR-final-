@@ -1,9 +1,5 @@
 [
 {
-"date": "2026-07-17",
-"estado": "DISTRIBUCION"
-},
-{
 "date": "2026-07-20",
 "estado": "DISTRIBUCION"
 },
@@ -357,6 +353,10 @@
 },
 {
 "date": "2026-12-24",
+"estado": "REENTRADA"
+},
+{
+"date": "2026-12-25",
 "estado": "REENTRADA"
 }
 ]
