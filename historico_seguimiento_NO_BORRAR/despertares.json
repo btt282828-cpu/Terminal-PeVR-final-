@@ -1411,5 +1411,34 @@
 "eslabon": "C2-OBRA",
 "cascada": "sin sentido claro"
 }
+},
+{
+"date": "2026-12-28",
+"sym": "URA",
+"fase": "DESPERTANDO",
+"pts": 10,
+"pre": 1,
+"caida": -46.6,
+"cmf": 0.079,
+"sil": 2,
+"vr": 0.94,
+"huellas": [
+"−47% de su máx 52s (paliza)",
+"45 pts bajo su media histórica",
+"volumen 0.94× (poca atención)",
+"1/3 estructurales"
+],
+"px0": 30.42,
+"inval": 27.62,
+"cerrada": false,
+"macro": {
+"usd": "baja",
+"usd_ratio": 104.5,
+"usd_cmf": 0.161,
+"china": "mixta",
+"china_cmf": -0.045,
+"eslabon": "C2-OBRA",
+"cascada": "el dinero BAJA por la cadena (rota hacia energía y materia prima)"
+}
 }
 ]
